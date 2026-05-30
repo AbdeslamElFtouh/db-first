@@ -1,4 +1,13 @@
-# Database Concessionario Auto Usate
+# Schema Database Concessionario Auto Usate
+
+## Tabella: `marche`
+
+| Nome Colonna | Tipo | Attributi | 
+|---|---|---| 
+| `id` | INT | PRIMARY KEY, AUTO_INCREMENT | 
+| `nome_produttore` | VARCHAR(30) | NOT NULL, UNIQUE | 
+| `modello` | VARCHAR(30) | NOT NULL, UNIQUE | 
+| `data_uscita` | SMALLINT | NOT NULL | 
 
 ## Tabella: `auto_usate`
 
