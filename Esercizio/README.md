@@ -5,9 +5,9 @@
 | Nome Colonna | Tipo | Attributi | 
 |---|---|---| 
 | `id` | INT | PRIMARY KEY, AUTO_INCREMENT | 
-| `nome_produttore` | VARCHAR(30) | NOT NULL, UNIQUE | 
-| `modello` | VARCHAR(30) | NOT NULL, UNIQUE | 
-| `data_uscita` | SMALLINT | NOT NULL | 
+| `nome_produttore` | VARCHAR(30) | NOT NULL | 
+| `modello` | VARCHAR(30) | NOT NULL | 
+| `data_uscita` | DATE | NOT NULL | 
 
 ## Tabella: `auto_usate`
 
@@ -15,10 +15,10 @@
 |---|---|---|
 | `id` | INT | PRIMARY KEY, AUTO_INCREMENT |
 | `marca` | VARCHAR(30) | NOT NULL | 
-| `prezzo` | DECIMAL(10,2) | NOT NULL | 
-| `data_immatricolazione` | SMALLINT | NOT NULL | 
-| `chilometraggio` | INT | NOT NULL | 
-| `cilindrata` | INT | NULL | 
+| `prezzo` | DECIMAL(12,2) | NOT NULL | 
+| `data_immatricolazione` | DATE | NOT NULL | 
+| `chilometraggio` | MEDIUMINT | NOT NULL | 
+| `cilindrata` | MEDIUMINT | NOT NULL | 
 | `classe_emissioni` | VARCHAR(15) | NULL | 
 | `colore` | VARCHAR(30) | NULL | 
 | `numero_porte` | TINYINT | NOT NULL | 
